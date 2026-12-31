@@ -1,0 +1,50 @@
+Independent SQLite cross-check of portable report queries (not MySQL execution evidence).
+
+Report 1
+['customer_id', 'name', 'order_id', 'order_date', 'status', 'order_total']
+(1, 'Aarav Demo', 1, '2026-12-01', 'Completed', 2400)
+(1, 'Aarav Demo', 3, '2026-12-03', 'Completed', 1600)
+(2, 'Diya Demo', 2, '2026-12-02', 'Completed', 1800)
+(2, 'Diya Demo', 6, '2026-12-06', 'Completed', 2300)
+(3, 'Kabir Demo', 4, '2026-12-04', 'Pending', 700)
+(4, 'Meera Demo', 5, '2026-12-05', 'Cancelled', 500)
+(5, 'Isha Demo', 7, '2026-12-07', 'Pending', 350)
+
+Report 2
+['product_id', 'product_name', 'units_sold', 'sales']
+(2, 'Mouse', 5, 3000)
+(3, 'SQL Handbook', 3, 1500)
+(1, 'Keyboard', 1, 1200)
+(5, 'Desk Lamp', 1, 900)
+(4, 'Web Development Book', 1, 800)
+(6, 'Water Bottle', 2, 700)
+
+Report 3
+['total_revenue']
+(8100,)
+
+Report 4
+['category_name', 'units_sold', 'sales']
+('Electronics', 6, 4200)
+('Books', 4, 2300)
+('Home', 3, 1600)
+
+Report 5
+['product_name', 'units_sold']
+('Mouse', 5)
+('SQL Handbook', 3)
+('Water Bottle', 2)
+
+Report 6
+['customer_id', 'name']
+(6, 'Rohan Demo')
+
+Report 7
+['order_id', 'name', 'order_status', 'amount', 'method', 'payment_status']
+(1, 'Aarav Demo', 'Completed', 2400, 'UPI', 'Paid')
+(2, 'Diya Demo', 'Completed', 1800, 'Card', 'Paid')
+(3, 'Aarav Demo', 'Completed', 1600, 'UPI', 'Paid')
+(4, 'Kabir Demo', 'Pending', 700, 'Cash', 'Pending')
+(5, 'Meera Demo', 'Cancelled', 500, 'Card', 'Failed')
+(6, 'Diya Demo', 'Completed', 2300, 'Card', 'Paid')
+(7, 'Isha Demo', 'Pending', None, None, 'No payment record')
